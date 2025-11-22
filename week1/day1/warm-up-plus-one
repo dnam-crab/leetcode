@@ -1,0 +1,10 @@
+/**
+ * @param {number[]} digits
+ * @return {number[]}
+ */
+var plusOne = function(digits) {
+    const string_of_num = digits.join('')
+    const new_num = BigInt(string_of_num) + BigInt(1)
+    const string_new_of_num = new_num.toString()
+    return string_new_of_num.split('').map(item => Number(item))
+};
